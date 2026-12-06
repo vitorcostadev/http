@@ -119,10 +119,6 @@ scope and security notes before relying on it.
 │   ├── http_parser.c
 │   ├── http_response.c
 │   └── socket_server.c
-├── docs/
-│   ├── relatories/
-│   ├── use_cases/
-│   └── user_stories/
 └── www/
     └── index.html
 ```
